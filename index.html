@@ -3,33 +3,33 @@
 <title>Marwan CRM — Preview</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
-body{background:#070d1a;color:#e8eef9;display:flex;min-height:100vh}
-aside{width:230px;background:linear-gradient(180deg,#0d1730,#0a1224);border-right:1px solid #1b2a4a;padding:22px 16px;position:sticky;top:0;height:100vh}
+body{background:#12081f;color:#f3efff;display:flex;min-height:100vh}
+aside{width:230px;background:linear-gradient(180deg,#1e1038,#170b2e);border-right:1px solid #3b2566;padding:22px 16px;position:sticky;top:0;height:100vh}
 .brand{display:flex;gap:12px;align-items:center;margin-bottom:30px}
-.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#3b82f6,#06b6d4);display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff}
-.brand b{font-size:17px}.brand span{display:block;color:#7d92b8;font-size:12px}
-nav a{display:flex;gap:12px;align-items:center;color:#93a7c9;text-decoration:none;padding:11px 13px;border-radius:11px;margin-bottom:4px;font-size:14px;cursor:pointer}
-nav a:hover{background:#13203c;color:#fff}nav a.active{background:linear-gradient(90deg,#1d3a6e,#13294f);color:#fff}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#a855f7,#ec4899);display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff}
+.brand b{font-size:17px}.brand span{display:block;color:#a78bca;font-size:12px}
+nav a{display:flex;gap:12px;align-items:center;color:#c4b5e8;text-decoration:none;padding:11px 13px;border-radius:11px;margin-bottom:4px;font-size:14px;cursor:pointer}
+nav a:hover{background:#2a1850;color:#fff}nav a.active{background:linear-gradient(90deg,#4c1d95,#2e1065);color:#fff}
 main{flex:1;padding:24px 30px;min-width:0}
 .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;gap:16px;flex-wrap:wrap}
-.top h1{font-size:27px}.top p{color:#7d92b8;font-size:13px;margin-top:4px}
-.user{display:flex;gap:11px;align-items:center;background:#0d1730;border:1px solid #1b2a4a;padding:8px 14px 8px 8px;border-radius:999px;font-size:13px}
+.top h1{font-size:27px}.top p{color:#a78bca;font-size:13px;margin-top:4px}
+.user{display:flex;gap:11px;align-items:center;background:#1e1038;border:1px solid #3b2566;padding:8px 14px 8px 8px;border-radius:999px;font-size:13px}
 .avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#f59e0b,#ef4444);display:grid;place-items:center;font-weight:800}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:24px}
-.card{background:linear-gradient(160deg,#101d38,#0b1529);border:1px solid #1e3054;border-radius:16px;padding:20px}
-.card span{color:#7d92b8;font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+.card{background:linear-gradient(160deg,#241243,#180b33);border:1px solid #452a7a;border-radius:16px;padding:20px}
+.card span{color:#a78bca;font-size:12px;text-transform:uppercase;letter-spacing:.6px}
 .card b{display:block;font-size:30px;margin:8px 0 4px}.card small{color:#4ade80}
-.panel{background:#0b1529;border:1px solid #1b2a4a;border-radius:16px;padding:20px;margin-bottom:20px;overflow-x:auto}
+.panel{background:#180b33;border:1px solid #3b2566;border-radius:16px;padding:20px;margin-bottom:20px;overflow-x:auto}
 .panel h2{font-size:17px;margin-bottom:16px}
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
-select,input{background:#0d1730;border:1px solid #22365e;color:#e8eef9;border-radius:10px;padding:10px 12px;font-size:13px}
+select,input{background:#1e1038;border:1px solid #4c2f85;color:#f3efff;border-radius:10px;padding:10px 12px;font-size:13px}
 table{width:100%;border-collapse:collapse;font-size:13px;min-width:760px}
-th{text-align:left;color:#7d92b8;padding:11px 12px;border-bottom:1px solid #1b2a4a;font-weight:600}
-td{padding:12px;border-bottom:1px solid #12203c}tr:hover td{background:#0f1c36}
+th{text-align:left;color:#a78bca;padding:11px 12px;border-bottom:1px solid #3b2566;font-weight:600}
+td{padding:12px;border-bottom:1px solid #22104a}tr:hover td{background:#261452}
 .badge{padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}
 .g{background:#123524;color:#4ade80}.a{background:#3a2c10;color:#fbbf24}.r{background:#3a1620;color:#fb7185}.b{background:#12304a;color:#38bdf8}
 .page{display:none}.page.show{display:block}
-.bar{height:9px;background:#16264a;border-radius:99px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#3b82f6,#06b6d4);border-radius:99px}
+.bar{height:9px;background:#2e1a57;border-radius:99px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#a855f7,#ec4899);border-radius:99px}
 .note{color:#54698c;font-size:12px;margin-top:8px}
 @media(max-width:760px){aside{width:66px;padding:18px 10px}.brand div,nav a span{display:none}nav a{justify-content:center}main{padding:18px 14px}}
 </style></head><body>
@@ -46,7 +46,7 @@ td{padding:12px;border-bottom:1px solid #12203c}tr:hover td{background:#0f1c36}
 </aside>
 <main>
 <div class="top"><div><h1 id="title">Dashboard</h1><p id="subtitle">Overview of your students and follow-ups</p></div>
-<div class="user"><div class="avatar">M</div><div><b>Marwan Mohamed</b><br><span style="color:#7d92b8">Callcenter</span></div></div></div>
+<div class="user"><div class="avatar">M</div><div><b>Marwan Mohamed</b><br><span style="color:#a78bca">Callcenter</span></div></div></div>
 
 <section class="page show" id="dash">
 <div class="cards">
@@ -56,8 +56,8 @@ td{padding:12px;border-bottom:1px solid #12203c}tr:hover td{background:#0f1c36}
 <div class="card"><span>Remaining Fees</span><b>470,653 EGP</b><small style="color:#fbbf24">392 students</small></div>
 </div>
 <div class="panel"><h2>Collection Progress</h2>
-<p style="font-size:13px;color:#93a7c9">Paid <b style="color:#fff">66.8%</b> of total fees</p><div class="bar"><i style="width:66.8%"></i></div>
-<p class="note">Preview with dummy numbers.</p></div>
+<p style="font-size:13px;color:#c4b5e8">Paid <b style="color:#fff">66.8%</b> of total fees</p><div class="bar"><i style="width:66.8%"></i></div>
+<p class="note">Preview with placeholder numbers.</p></div>
 </section>
 
 <section class="page" id="students">
@@ -83,8 +83,8 @@ td{padding:12px;border-bottom:1px solid #12203c}tr:hover td{background:#0f1c36}
 <section class="page" id="leads"><div class="panel"><h2>Leads</h2>
 <table><thead><tr><th>Name</th><th>Mobile</th><th>Source</th><th>Interested In</th><th>Status</th></tr></thead>
 <tbody>
-<tr><td><b>Youssef Adel</b></td><td>01000000011</td><td>Facebook</td><td>Blue Bronze</td><td><span class="badge b">new</span></td></tr>
-<tr><td><b>Hana Samir</b></td><td>01000000012</td><td>WhatsApp</td><td>Blue Gold</td><td><span class="badge a">contacted</span></td></tr>
+<tr><td><b>Lead 1</b></td><td>—</td><td>Facebook</td><td>Blue Bronze</td><td><span class="badge b">new</span></td></tr>
+<tr><td><b>Lead 2</b></td><td>—</td><td>WhatsApp</td><td>Blue Gold</td><td><span class="badge a">contacted</span></td></tr>
 </tbody></table></div></section>
 
 <section class="page" id="fees"><div class="cards">
@@ -96,11 +96,11 @@ td{padding:12px;border-bottom:1px solid #12203c}tr:hover td{background:#0f1c36}
 <section class="page" id="tickets"><div class="panel"><h2>Tickets</h2>
 <table><thead><tr><th>#</th><th>Subject</th><th>Student</th><th>Priority</th><th>Status</th></tr></thead>
 <tbody>
-<tr><td>101</td><td>Group transfer request</td><td>Ahmed Samy</td><td><span class="badge a">medium</span></td><td><span class="badge b">open</span></td></tr>
-<tr><td>102</td><td>Payment confirmation</td><td>Sara Adel</td><td><span class="badge r">high</span></td><td><span class="badge g">closed</span></td></tr>
+<tr><td>101</td><td>Group transfer request</td><td>Student 1</td><td><span class="badge a">medium</span></td><td><span class="badge b">open</span></td></tr>
+<tr><td>102</td><td>Payment confirmation</td><td>Student 2</td><td><span class="badge r">high</span></td><td><span class="badge g">closed</span></td></tr>
 </tbody></table></div></section>
 
-<p class="note">Marwan CRM — preview only, dummy data.</p>
+<p class="note">Marwan CRM — preview only, no client data.</p>
 </main>
 <script>
 const titles={dash:["Dashboard","Overview of your students and follow-ups"],students:["Follow-Up Students","Track and manage student follow-ups by enrollment"],groups:["Groups","All active and waiting groups"],leads:["Leads","New interested students"],fees:["Fees","Collections and remaining balances"],tickets:["Tickets","Support requests"]};
@@ -111,12 +111,12 @@ document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>{
  title.textContent=titles[a.dataset.p][0];subtitle.textContent=titles[a.dataset.p][1];
 });
 const data=[
-["Ahmed Samy","01000000001","Blue Bronze","General 2","Online - RSH Meet","completed","paid"],
-["Sara Adel","01000000002","Blue Gold","General 1","Maadi","active","remaining"],
-["Omar Khaled","01000000003","Blue Bronze","Level 3","Online - RSH Meet","active","paid"],
-["Nour El Din","01000000004","Blue Silver","General 2","Helwan","waiting from postponed","remaining"],
-["Mona Hassan","01000000005","Blue Bronze","Level 1","Online - RSH Meet","active","remaining"],
-["Karim Adel","01000000006","Blue Gold","General 3","Maadi","completed","paid"]];
+["Student 1","—","Blue Bronze","General 2","Online","completed","paid"],
+["Student 2","—","Blue Gold","General 1","Branch A","active","remaining"],
+["Student 3","—","Blue Bronze","Level 3","Online","active","paid"],
+["Student 4","—","Blue Silver","General 2","Branch B","waiting from postponed","remaining"],
+["Student 5","—","Blue Bronze","Level 1","Online","active","remaining"],
+["Student 6","—","Blue Gold","General 3","Branch A","completed","paid"]];
 const bc=s=>s==="active"?"g":s==="completed"?"b":"a";
 function render(f){rows.innerHTML=data.filter(r=>f==="all"||r[6]===f).map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="badge g">${r[3]}</span></td><td>${r[4]}</td><td><span class="badge ${bc(r[5])}">${r[5]}</span></td><td><span class="badge ${r[6]==="paid"?"g":"r"}">${r[6]==="paid"?"Fully Paid":"With Remaining Fees"}</span></td></tr>`).join('')}
 render("all");pay.onchange=e=>render(e.target.value);
