@@ -1,97 +1,123 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Follow-Up Students — Preview</title>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marwan CRM — Preview</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
-body{background:#0b1220;color:#e6edf7;display:flex;min-height:100vh}
-aside{width:64px;background:#0e1628;border-right:1px solid #1c2a44;display:flex;flex-direction:column;align-items:center;padding:16px 0;gap:22px}
-aside .logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#2563eb,#0ea5e9);display:grid;place-items:center;font-weight:800;color:#fff}
-aside a{color:#8aa0c2;text-decoration:none;font-size:18px;width:40px;height:40px;display:grid;place-items:center;border-radius:10px}
-aside a.active,aside a:hover{background:#16233c;color:#fff}
-main{flex:1;padding:20px 26px;overflow-x:auto}
-.topbar{display:flex;justify-content:space-between;align-items:center;background:#101b30;border:1px solid #1c2a44;border-radius:14px;padding:12px 18px;margin-bottom:26px}
-.crumbs{color:#8aa0c2;font-size:14px}.crumbs b{color:#fff}
-.search{background:#0b1220;border:1px solid #22345a;border-radius:10px;padding:8px 14px;color:#8aa0c2;font-size:13px;min-width:220px}
-.user{display:flex;align-items:center;gap:10px;font-size:13px}
-.avatar{width:34px;height:34px;border-radius:50%;background:#2563eb;display:grid;place-items:center;font-weight:700}
-h1{font-size:30px;margin-bottom:6px}
-.sub{color:#8aa0c2;margin-bottom:20px;font-size:14px}
-.filters{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-select,input[type=text],input[type=date]{background:#101b30;border:1px solid #22345a;color:#e6edf7;border-radius:10px;padding:10px 12px;font-size:13px}
-label{font-size:12px;color:#8aa0c2;display:block;margin-bottom:6px}
-.dates{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
-table{width:100%;border-collapse:collapse;background:#0e1628;border:1px solid #1c2a44;border-radius:14px;overflow:hidden;font-size:13px}
-th{text-align:left;color:#8aa0c2;font-weight:600;padding:13px 14px;border-bottom:1px solid #1c2a44;white-space:nowrap}
-td{padding:13px 14px;border-bottom:1px solid #14203a;white-space:nowrap}
-tr:hover td{background:#111d33}
-.badge{padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700}
-.green{background:#123524;color:#4ade80}.amber{background:#3a2c10;color:#fbbf24}.red{background:#3a1620;color:#fb7185}.blue{background:#12304a;color:#38bdf8}
-.refresh{float:right;background:#16233c;border:1px solid #22345a;color:#e6edf7;border-radius:10px;padding:9px 16px;cursor:pointer}
-.note{margin-top:16px;color:#5b6f8f;font-size:12px}
-@media(max-width:700px){aside{display:none}.search{display:none}}
-</style>
-</head>
-<body>
+body{background:#070d1a;color:#e8eef9;display:flex;min-height:100vh}
+aside{width:230px;background:linear-gradient(180deg,#0d1730,#0a1224);border-right:1px solid #1b2a4a;padding:22px 16px;position:sticky;top:0;height:100vh}
+.brand{display:flex;gap:12px;align-items:center;margin-bottom:30px}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#3b82f6,#06b6d4);display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff}
+.brand b{font-size:17px}.brand span{display:block;color:#7d92b8;font-size:12px}
+nav a{display:flex;gap:12px;align-items:center;color:#93a7c9;text-decoration:none;padding:11px 13px;border-radius:11px;margin-bottom:4px;font-size:14px;cursor:pointer}
+nav a:hover{background:#13203c;color:#fff}nav a.active{background:linear-gradient(90deg,#1d3a6e,#13294f);color:#fff}
+main{flex:1;padding:24px 30px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;gap:16px;flex-wrap:wrap}
+.top h1{font-size:27px}.top p{color:#7d92b8;font-size:13px;margin-top:4px}
+.user{display:flex;gap:11px;align-items:center;background:#0d1730;border:1px solid #1b2a4a;padding:8px 14px 8px 8px;border-radius:999px;font-size:13px}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#f59e0b,#ef4444);display:grid;place-items:center;font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:24px}
+.card{background:linear-gradient(160deg,#101d38,#0b1529);border:1px solid #1e3054;border-radius:16px;padding:20px}
+.card span{color:#7d92b8;font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+.card b{display:block;font-size:30px;margin:8px 0 4px}.card small{color:#4ade80}
+.panel{background:#0b1529;border:1px solid #1b2a4a;border-radius:16px;padding:20px;margin-bottom:20px;overflow-x:auto}
+.panel h2{font-size:17px;margin-bottom:16px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+select,input{background:#0d1730;border:1px solid #22365e;color:#e8eef9;border-radius:10px;padding:10px 12px;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:760px}
+th{text-align:left;color:#7d92b8;padding:11px 12px;border-bottom:1px solid #1b2a4a;font-weight:600}
+td{padding:12px;border-bottom:1px solid #12203c}tr:hover td{background:#0f1c36}
+.badge{padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}
+.g{background:#123524;color:#4ade80}.a{background:#3a2c10;color:#fbbf24}.r{background:#3a1620;color:#fb7185}.b{background:#12304a;color:#38bdf8}
+.page{display:none}.page.show{display:block}
+.bar{height:9px;background:#16264a;border-radius:99px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#3b82f6,#06b6d4);border-radius:99px}
+.note{color:#54698c;font-size:12px;margin-top:8px}
+@media(max-width:760px){aside{width:66px;padding:18px 10px}.brand div,nav a span{display:none}nav a{justify-content:center}main{padding:18px 14px}}
+</style></head><body>
 <aside>
-<div class="logo">M</div>
-<a href="#" title="Dashboard">▦</a>
-<a href="#" title="Attendance">◷</a>
-<a href="#" title="Statistics">▥</a>
-<a href="#" class="active" title="Students">👥</a>
-<a href="#" title="Groups">▤</a>
-<a href="#" title="Exam">✎</a>
-<a href="#" title="Certificate">🎓</a>
-<a href="#" title="Leads">◎</a>
-<a href="#" title="Tickets">🎫</a>
+<div class="brand"><div class="logo">M</div><div><b>Marwan CRM</b><span>Student Management</span></div></div>
+<nav id="nav">
+<a class="active" data-p="dash">▦ <span>Dashboard</span></a>
+<a data-p="students">👥 <span>Follow-Up Students</span></a>
+<a data-p="groups">▤ <span>Groups</span></a>
+<a data-p="leads">◎ <span>Leads</span></a>
+<a data-p="fees">💳 <span>Fees</span></a>
+<a data-p="tickets">🎫 <span>Tickets</span></a>
+</nav>
 </aside>
 <main>
-<div class="topbar">
-<div class="crumbs">Students &nbsp;›&nbsp; <b>FollowUp Students</b></div>
-<div class="search">Search pages</div>
-<div class="user"><div class="avatar">M</div><div><b>Marwan Mohamed</b><br><span style="color:#8aa0c2">Callcenter</span></div></div>
+<div class="top"><div><h1 id="title">Dashboard</h1><p id="subtitle">Overview of your students and follow-ups</p></div>
+<div class="user"><div class="avatar">M</div><div><b>Marwan Mohamed</b><br><span style="color:#7d92b8">Callcenter</span></div></div></div>
+
+<section class="page show" id="dash">
+<div class="cards">
+<div class="card"><span>Total Students</span><b>1,241</b><small>▲ 4.2% this month</small></div>
+<div class="card"><span>Active Groups</span><b>86</b><small>▲ 3 new groups</small></div>
+<div class="card"><span>Fully Paid</span><b>829</b><small>66.8% of students</small></div>
+<div class="card"><span>Remaining Fees</span><b>470,653 EGP</b><small style="color:#fbbf24">392 students</small></div>
 </div>
-<button class="refresh" onclick="location.reload()">↻ Refresh</button>
-<h1>Follow-Up Students</h1>
-<p class="sub">Track and manage student follow-ups by enrollment</p>
+<div class="panel"><h2>Collection Progress</h2>
+<p style="font-size:13px;color:#93a7c9">Paid <b style="color:#fff">66.8%</b> of total fees</p><div class="bar"><i style="width:66.8%"></i></div>
+<p class="note">Preview with dummy numbers.</p></div>
+</section>
+
+<section class="page" id="students">
+<div class="panel"><h2>Follow-Up Students</h2>
 <div class="filters">
 <select><option>All Branches</option><option>Online - RSH Meet</option><option>Maadi</option><option>Helwan</option></select>
-<input type="text" placeholder="Search by name or mobile...">
+<input placeholder="Search by name or mobile...">
 <select><option>All Status</option><option>active</option><option>completed</option><option>waiting from postponed</option></select>
 <select><option>All Courses</option><option>Blue Bronze</option><option>Blue Gold</option><option>Blue Silver</option></select>
-<select><option>All Group Status</option><option>In Group</option><option>Not In Group</option></select>
 <select id="pay"><option value="all">All Payment Statuses</option><option value="paid">Fully Paid</option><option value="remaining">With Remaining Fees</option></select>
-<select><option>All Students</option></select>
 </div>
-<div class="dates">
-<div><label>Follow-Up From</label><input type="date"></div>
-<div><label>Follow-Up To</label><input type="date"></div>
-<div><label>Enrolled From</label><input type="date"></div>
-</div>
-<table>
-<thead><tr><th>Student Name</th><th>Mobile</th><th>Course</th><th>Level</th><th>Branch</th><th>Enrolled</th><th>Status</th><th>Payment</th><th>Follow-Up Date</th></tr></thead>
-<tbody id="rows"></tbody>
-</table>
-<p class="note">Preview only — dummy data for design purposes.</p>
+<table><thead><tr><th>Student</th><th>Mobile</th><th>Course</th><th>Level</th><th>Branch</th><th>Status</th><th>Payment</th></tr></thead><tbody id="rows"></tbody></table>
+</div></section>
+
+<section class="page" id="groups"><div class="panel"><h2>Groups</h2>
+<table><thead><tr><th>Group</th><th>Course</th><th>Level</th><th>Schedule</th><th>Students</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td><b>Mon-Thu 2PM</b></td><td>Blue Bronze</td><td>General 2</td><td>Mon / Thu — 2:00 PM</td><td>18</td><td><span class="badge g">active</span></td></tr>
+<tr><td><b>Sat 8AM</b></td><td>Blue Bronze</td><td>General 1</td><td>Sat — 8:00 AM</td><td>15</td><td><span class="badge g">active</span></td></tr>
+<tr><td><b>Sun-Tue 6PM</b></td><td>Blue Gold</td><td>Level 4</td><td>Sun / Tue — 6:00 PM</td><td>12</td><td><span class="badge a">waiting</span></td></tr>
+</tbody></table></div></section>
+
+<section class="page" id="leads"><div class="panel"><h2>Leads</h2>
+<table><thead><tr><th>Name</th><th>Mobile</th><th>Source</th><th>Interested In</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td><b>Youssef Adel</b></td><td>01000000011</td><td>Facebook</td><td>Blue Bronze</td><td><span class="badge b">new</span></td></tr>
+<tr><td><b>Hana Samir</b></td><td>01000000012</td><td>WhatsApp</td><td>Blue Gold</td><td><span class="badge a">contacted</span></td></tr>
+</tbody></table></div></section>
+
+<section class="page" id="fees"><div class="cards">
+<div class="card"><span>Collected</span><b>812,400 EGP</b><small>this term</small></div>
+<div class="card"><span>Remaining</span><b>470,653 EGP</b><small style="color:#fbbf24">392 students</small></div>
+<div class="card"><span>Fully Paid</span><b>829</b><small>students</small></div>
+</div></section>
+
+<section class="page" id="tickets"><div class="panel"><h2>Tickets</h2>
+<table><thead><tr><th>#</th><th>Subject</th><th>Student</th><th>Priority</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>101</td><td>Group transfer request</td><td>Ahmed Samy</td><td><span class="badge a">medium</span></td><td><span class="badge b">open</span></td></tr>
+<tr><td>102</td><td>Payment confirmation</td><td>Sara Adel</td><td><span class="badge r">high</span></td><td><span class="badge g">closed</span></td></tr>
+</tbody></table></div></section>
+
+<p class="note">Marwan CRM — preview only, dummy data.</p>
 </main>
 <script>
+const titles={dash:["Dashboard","Overview of your students and follow-ups"],students:["Follow-Up Students","Track and manage student follow-ups by enrollment"],groups:["Groups","All active and waiting groups"],leads:["Leads","New interested students"],fees:["Fees","Collections and remaining balances"],tickets:["Tickets","Support requests"]};
+document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>{
+ document.querySelectorAll('#nav a').forEach(x=>x.classList.remove('active'));a.classList.add('active');
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('show'));
+ document.getElementById(a.dataset.p).classList.add('show');
+ title.textContent=titles[a.dataset.p][0];subtitle.textContent=titles[a.dataset.p][1];
+});
 const data=[
-["Ahmed Samy","01000000001","Blue Bronze","General 2","Online - RSH Meet","07 Mar 2026","completed","paid"],
-["Sara Adel","01000000002","Blue Gold","General 1","Maadi","26 Oct 2026","active","remaining"],
-["Omar Khaled","01000000003","Blue Bronze","Level 3","Online - RSH Meet","18 Oct 2026","active","paid"],
-["Nour El Din","01000000004","Blue Silver","General 2","Helwan","02 Nov 2026","waiting from postponed","remaining"],
-["Mona Hassan","01000000005","Blue Bronze","Level 1","Online - RSH Meet","11 Nov 2026","active","remaining"],
-["Karim Adel","01000000006","Blue Gold","General 3","Maadi","20 Nov 2026","completed","paid"]
-];
-const badge=s=>s==="active"?"green":s==="completed"?"blue":"amber";
-function render(f){
- document.getElementById('rows').innerHTML=data.filter(r=>f==="all"||r[7]===f).map(r=>
- `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="badge green">${r[3]}</span></td><td>${r[4]}</td><td>${r[5]}</td><td><span class="badge ${badge(r[6])}">${r[6]}</span></td><td><span class="badge ${r[7]==="paid"?"green":"red"}">${r[7]==="paid"?"Fully Paid":"With Remaining Fees"}</span></td><td>Jul 3, 2026</td></tr>`).join('');
-}
-render("all");
-document.getElementById('pay').onchange=e=>render(e.target.value);
-</script>
-</body>
-</html>
+["Ahmed Samy","01000000001","Blue Bronze","General 2","Online - RSH Meet","completed","paid"],
+["Sara Adel","01000000002","Blue Gold","General 1","Maadi","active","remaining"],
+["Omar Khaled","01000000003","Blue Bronze","Level 3","Online - RSH Meet","active","paid"],
+["Nour El Din","01000000004","Blue Silver","General 2","Helwan","waiting from postponed","remaining"],
+["Mona Hassan","01000000005","Blue Bronze","Level 1","Online - RSH Meet","active","remaining"],
+["Karim Adel","01000000006","Blue Gold","General 3","Maadi","completed","paid"]];
+const bc=s=>s==="active"?"g":s==="completed"?"b":"a";
+function render(f){rows.innerHTML=data.filter(r=>f==="all"||r[6]===f).map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="badge g">${r[3]}</span></td><td>${r[4]}</td><td><span class="badge ${bc(r[5])}">${r[5]}</span></td><td><span class="badge ${r[6]==="paid"?"g":"r"}">${r[6]==="paid"?"Fully Paid":"With Remaining Fees"}</span></td></tr>`).join('')}
+render("all");pay.onchange=e=>render(e.target.value);
+</script></body></html>
